@@ -198,15 +198,15 @@ body {
     color: transparent;
     background-image: linear-gradient(
         90deg,
-        rgb(105, 105, 88) 45.44%,
-        white 45.44%
+        rgb(105, 105, 88) 42.5%,
+        white 42.5%
     );
     background-clip: text;
     -webkit-text-stroke: 0.8px #333;
 }
 .rating-engine.four-stars {
     color: transparent;
-    background-image: linear-gradient(90deg, rgb(112, 112, 92) 40%, white 40%);
+    background-image: linear-gradient(90deg, rgb(112, 112, 92) 37%, white 37%);
     background-clip: text;
     -webkit-text-stroke: 0.8px #333;
 }
